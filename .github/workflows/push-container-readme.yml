@@ -12,7 +12,7 @@ on:
 
 jobs:
   push_container_readme:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-26.04
     name: Push README to Docker Hub
 
     steps:
